@@ -1,0 +1,269 @@
+name: Angelic Choir (Celestial Overspill Effect)
+type: power
+_id: ErxhDMLY40PU8S8z
+img: icons/magic/holy/barrier-shield-winged-cross.webp
+system:
+  name:
+    type: String
+    label: Name
+  description:
+    type: String
+    label: Description
+    value: ''
+  powerUsage:
+    type: String
+    label: Power Usage
+    value: once-per-battle
+  recharge:
+    type: Number
+    label: Recharge
+    value: 0
+  rechargeAttempts:
+    type: Number
+    label: Number of Recharges Attempted
+    value: 0
+  quantity:
+    type: Number
+    label: Uses
+    value: 1
+  maxQuantity:
+    type: String
+    label: Max Uses
+    value: '1'
+  embeddedMacro:
+    type: String
+    label: Embedded Macro
+    value: ''
+  sequencer:
+    ray: ''
+    self: ''
+    target: ''
+    reversed: false
+  children: []
+  powerUsageSecondary:
+    type: String
+    label: Secondary Power Usage
+    value: ''
+  quantitySecondary:
+    type: Number
+    label: Secondary Uses
+    value: null
+  maxQuantitySecondary:
+    type: String
+    label: Max Secondary Uses
+    value: ''
+  group:
+    type: String
+    label: Group
+    value: ''
+  powerSource:
+    type: String
+    label: Power Source
+    value: class
+  powerSourceName:
+    type: String
+    label: Power Source Name
+    value: Sorcerer
+  powerOriginName:
+    type: String
+    label: Power Original Name
+    value: Angelic Choir (Celestial Overspill Effect)
+  powerType:
+    type: String
+    label: Power Type
+    value: talent
+  powerLevel:
+    type: Number
+    label: Level
+    value: 1
+  actionType:
+    type: String
+    label: Action
+    value: quick
+  range:
+    type: String
+    label: Range
+    value: ''
+  trigger:
+    type: String
+    label: Trigger
+    value: After gathering power.
+  target:
+    type: String
+    label: Target
+    value: ''
+  always:
+    type: String
+    label: Always
+    value: ''
+  attack:
+    type: String
+    label: Attack
+    value: ''
+  critMod:
+    type: String
+    label: Attack
+    value: ''
+  hit:
+    type: String
+    label: Hit
+    value: ''
+  hitEven:
+    type: String
+    label: Natural Even Hit
+    value: ''
+  hitOdd:
+    type: String
+    label: Natural Odd Hit
+    value: ''
+  crit:
+    type: String
+    label: Crit
+    value: ''
+  miss:
+    type: String
+    label: Miss
+    value: ''
+  missEven:
+    type: String
+    label: Even Miss
+    value: ''
+  missOdd:
+    type: String
+    label: Odd Miss
+    value: ''
+  resources:
+    type: String
+    label: Resources
+    value: ''
+  castBroadEffect:
+    type: String
+    label: Cast for Broad Effect
+    value: ''
+  castPower:
+    type: String
+    label: Cast for Power
+    value: ''
+  sustainedEffect:
+    type: String
+    label: Opening and Sustained Effect
+    value: ''
+  finalVerse:
+    type: String
+    label: Final Verse
+    value: ''
+  special:
+    type: String
+    label: Special
+    value: ''
+  effect:
+    type: String
+    label: Effect
+    value: <p>Up to [[@ed]] nearby allies gain [[3*@lvl]] temporary hit points.</p>
+  spellLevel2:
+    hide: false
+    type: String
+    label: 2nd Level Spell
+    value: ''
+  spellLevel3:
+    hide: false
+    type: String
+    label: 3rd Level Spell
+    value: ''
+  spellLevel4:
+    hide: false
+    type: String
+    label: 4th Level Spell
+    value: ''
+  spellLevel5:
+    hide: false
+    type: String
+    label: 5th Level Spell
+    value: ''
+  spellLevel6:
+    hide: false
+    type: String
+    label: 6th Level Spell
+    value: ''
+  spellLevel7:
+    hide: false
+    type: String
+    label: 7th Level Spell
+    value: ''
+  spellLevel8:
+    hide: false
+    type: String
+    label: 8th Level Spell
+    value: ''
+  spellLevel9:
+    hide: false
+    type: String
+    label: 9th Level Spell
+    value: ''
+  spellLevel10:
+    hide: false
+    type: String
+    label: 10th Level Spell
+    value: ''
+  spellLevel11:
+    hide: false
+    type: String
+    label: 11th Level Spell
+    value: ''
+  spellChain:
+    type: String
+    label: Chain Spell
+    value: ''
+  breathWeapon:
+    type: String
+    label: Breath Weapon
+    value: ''
+  sustainOn:
+    type: Number
+    label: Sustain On
+    value: null
+  rollTable:
+    type: String
+    label: Roll Table
+    value: ''
+  feats:
+    '0':
+      description:
+        type: String
+        value: >-
+          <p><em>Angelic Choir</em> can affect one additional target, which can
+          be yourself, and the temporary hit points it grants increase to
+          [[5*@lvl]]. </p>
+      isActive:
+        type: Boolean
+        value: false
+      tier:
+        type: String
+        value: champion
+      powerUsage:
+        type: String
+        value: ''
+      quantity:
+        type: Number
+        value: null
+      maxQuantity:
+        type: Number
+        value: null
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+  nPjNg32wEG3J72a7: 3
+flags: {}
+_stats:
+  coreVersion: '14.369'
+  systemId: archmage
+  systemVersion: 1.42.0
+  createdTime: 1791705217641
+  modifiedTime: 1791711776921
+  lastModifiedBy: gRyQPzxMszw0RaPu
+  compendiumSource: null
+  duplicateSource: null
+  exportSource: null
+_key: '!items!ErxhDMLY40PU8S8z'

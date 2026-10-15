@@ -1,0 +1,160 @@
+{
+  "id": "13a-niches",
+  "title": "13 Niches for 13th Age",
+  "version": "1.0.0",
+  "compatibility": {
+    "minimum": "14",
+    "verified": "14.369"
+  },
+  "authors": [
+    {
+      "name": "Federico Pederzolli",
+			"discord": "legofed3",
+      "flags": {}
+    }
+  ],
+  "flags": {
+    "canUpload": true
+  },
+  "url": "https://github.com/LegoFed3/13a-niches/tree/main",
+  "manifest": "https://github.com/LegoFed3/13a-niches/releases/latest/download/module.json",
+  "download": "https://github.com/LegoFed3/13a-niches/releases/latest/download/module.zip",
+  "packFolders": [
+    {
+      "name": "3pp",
+      "sorting": "m",
+      "packs": [
+        "barbarian-2e",
+        "bard-2e",
+        "cleric-2e",
+        "fighter-2e",
+        "paladin-2e",
+        "ranger-2e",
+        "rogue-2e",
+        "sorcerer-2e",
+        "wizard-2e"
+      ]
+    }
+  ],
+  "packs": [
+    {
+      "name": "barbarian-2e",
+      "label": "Barbarian (2e)",
+      "path": "packs/barbarian-2e",
+      "type": "Item",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "system": "archmage",
+      "flags": {}
+    },
+    {
+      "name": "bard-2e",
+      "label": "Bard (2e)",
+      "path": "packs/bard-2e",
+      "type": "Item",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "system": "archmage",
+      "flags": {}
+    },
+    {
+      "name": "cleric-2e",
+      "label": "Cleric (2e)",
+      "path": "packs/cleric-2e",
+      "type": "Item",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "system": "archmage",
+      "flags": {}
+    },
+    {
+      "name": "fighter-2e",
+      "label": "Fighter (2e)",
+      "path": "packs/fighter-2e",
+      "type": "Item",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "system": "archmage",
+      "flags": {}
+    },
+    {
+      "name": "paladin-2e",
+      "label": "Paladin (2e)",
+      "path": "packs/paladin-2e",
+      "type": "Item",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "system": "archmage",
+      "flags": {}
+    },
+    {
+      "name": "ranger-2e",
+      "label": "Ranger (2e)",
+      "path": "packs/ranger-2e",
+      "type": "Item",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "system": "archmage",
+      "flags": {}
+    },
+    {
+      "name": "rogue-2e",
+      "label": "Rogue (2e)",
+      "path": "packs/rogue-2e",
+      "type": "Item",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "system": "archmage",
+      "flags": {}
+    },
+    {
+      "name": "sorcerer-2e",
+      "label": "Sorcerer (2e)",
+      "path": "packs/sorcerer-2e",
+      "type": "Item",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "system": "archmage",
+      "flags": {}
+    },
+    {
+      "name": "wizard-2e",
+      "label": "Wizard (2e)",
+      "path": "packs/wizard-2e",
+      "type": "Item",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "system": "archmage",
+      "flags": {}
+    }
+  ],
+  "relationships": {
+    "systems": [{
+      "id": "archmage",
+      "type": "system",
+      "compatibility": {
+        "minimum": "1.42.0",
+        "verified": "1.42.0"
+      }
+    }]
+  },
+  "description": ""
+}

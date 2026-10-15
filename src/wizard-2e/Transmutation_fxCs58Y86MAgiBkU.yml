@@ -1,0 +1,308 @@
+name: Transmutation
+type: power
+_id: fxCs58Y86MAgiBkU
+img: icons/magic/symbols/runes-carved-stone-purple.webp
+system:
+  name:
+    type: String
+    label: Name
+  description:
+    type: String
+    label: Description
+    value: ''
+  powerUsage:
+    type: String
+    label: Power Usage
+    value: ''
+  recharge:
+    type: Number
+    label: Recharge
+    value: 0
+  rechargeAttempts:
+    type: Number
+    label: Number of Recharges Attempted
+    value: 0
+  quantity:
+    type: Number
+    label: Uses
+    value: null
+  maxQuantity:
+    type: String
+    label: Max Uses
+    value: ''
+  embeddedMacro:
+    type: String
+    label: Embedded Macro
+    value: ''
+  sequencer:
+    ray: ''
+    self: ''
+    target: ''
+    reversed: false
+  children: []
+  powerUsageSecondary:
+    type: String
+    label: Secondary Power Usage
+    value: ''
+  quantitySecondary:
+    type: Number
+    label: Secondary Uses
+    value: null
+  maxQuantitySecondary:
+    type: String
+    label: Max Secondary Uses
+    value: ''
+  group:
+    type: String
+    label: Group
+    value: ''
+  powerSource:
+    type: String
+    label: Power Source
+    value: class
+  powerSourceName:
+    type: String
+    label: Power Source Name
+    value: Wizard
+  powerOriginName:
+    type: String
+    label: Power Original Name
+    value: Transmutation
+  powerType:
+    type: String
+    label: Power Type
+    value: talent
+  powerLevel:
+    type: Number
+    label: Level
+    value: 1
+  actionType:
+    type: String
+    label: Action
+    value: ''
+  range:
+    type: String
+    label: Range
+    value: ''
+  trigger:
+    type: String
+    label: Trigger
+    value: ''
+  target:
+    type: String
+    label: Target
+    value: ''
+  always:
+    type: String
+    label: Always
+    value: ''
+  attack:
+    type: String
+    label: Attack
+    value: ''
+  critMod:
+    type: String
+    label: Attack
+    value: ''
+  hit:
+    type: String
+    label: Hit
+    value: ''
+  hitEven:
+    type: String
+    label: Natural Even Hit
+    value: ''
+  hitOdd:
+    type: String
+    label: Natural Odd Hit
+    value: ''
+  crit:
+    type: String
+    label: Crit
+    value: ''
+  miss:
+    type: String
+    label: Miss
+    value: ''
+  missEven:
+    type: String
+    label: Even Miss
+    value: ''
+  missOdd:
+    type: String
+    label: Odd Miss
+    value: ''
+  resources:
+    type: String
+    label: Resources
+    value: ''
+  castBroadEffect:
+    type: String
+    label: Cast for Broad Effect
+    value: ''
+  castPower:
+    type: String
+    label: Cast for Power
+    value: ''
+  sustainedEffect:
+    type: String
+    label: Opening and Sustained Effect
+    value: ''
+  finalVerse:
+    type: String
+    label: Final Verse
+    value: ''
+  special:
+    type: String
+    label: Special
+    value: ''
+  effect:
+    type: String
+    label: Effect
+    value: >-
+      <p>You gain a +1 bonus to either Strength, Constitution, or Dexterity as
+      you transmute your own flesh to better suit your purposes. You can change
+      which ability score gets the bonus during a full heal up. At 5th level,
+      you can boost two of those ability scores at a time, and at 8th level you
+      can boost all three. If you happen upon a <em>Manual of Enlightened
+      Flesh</em>, it has no effect for you, you already found a magical shortcut
+      to the same result (but you are allowed - nay, encouraged! - to snigger at
+      the barbarian doing fifty push-ups every morning to stay in shape while
+      you just magically make your muscles bigger with a snap of your
+      fingers).</p><p>In addition, you can change the damage type of any spell
+      dealing acid, cold, fire, force, lightning, necro, poison or thunder
+      damage to any other type on the list. Reflavour the spell as
+      appropriate.</p>
+  spellLevel2:
+    hide: false
+    type: String
+    label: 2nd Level Spell
+    value: ''
+  spellLevel3:
+    hide: false
+    type: String
+    label: 3rd Level Spell
+    value: ''
+  spellLevel4:
+    hide: false
+    type: String
+    label: 4th Level Spell
+    value: ''
+  spellLevel5:
+    hide: false
+    type: String
+    label: 5th Level Spell
+    value: ''
+  spellLevel6:
+    hide: false
+    type: String
+    label: 6th Level Spell
+    value: ''
+  spellLevel7:
+    hide: false
+    type: String
+    label: 7th Level Spell
+    value: ''
+  spellLevel8:
+    hide: false
+    type: String
+    label: 8th Level Spell
+    value: ''
+  spellLevel9:
+    hide: false
+    type: String
+    label: 9th Level Spell
+    value: ''
+  spellLevel10:
+    hide: false
+    type: String
+    label: 10th Level Spell
+    value: ''
+  spellLevel11:
+    hide: false
+    type: String
+    label: 11th Level Spell
+    value: ''
+  spellChain:
+    type: String
+    label: Chain Spell
+    value: ''
+  breathWeapon:
+    type: String
+    label: Breath Weapon
+    value: ''
+  sustainOn:
+    type: Number
+    label: Sustain On
+    value: null
+  rollTable:
+    type: String
+    label: Roll Table
+    value: ''
+  feats:
+    '0':
+      description:
+        type: String
+        value: >-
+          <p>Once per battle, as a quick action when the E.D. is 2+, you can
+          make a nearby staggered enemy vulnerable to a damage type of your
+          choice until the end of your next turn.</p>
+      isActive:
+        type: Boolean
+        value: false
+      tier:
+        type: String
+        value: champion
+      powerUsage:
+        type: String
+        value: once-per-battle
+      quantity:
+        type: Number
+        value: 1
+      maxQuantity:
+        type: Number
+        value: 1
+    '1':
+      description:
+        type: String
+        value: >-
+          <p>You create the famed <em>Philosopher's Stone</em>. It's not much
+          use in battle, but you can pass it around during a quick rest to
+          increase the amount of healing granted by each recovery spent by you
+          and your allies by [[3*@int.mod]]. It might also serve other story
+          purposes, such as letting you stop aging or change “lesser” metals
+          into “nobler” ones, but those are best left to work out with your
+          GM.</p>
+      isActive:
+        type: Boolean
+        value: false
+      tier:
+        type: String
+        value: epic
+      powerUsage:
+        type: String
+        value: ''
+      quantity:
+        type: Number
+        value: null
+      maxQuantity:
+        type: Number
+        value: null
+effects: []
+folder: null
+sort: 0
+ownership:
+  default: 0
+  nPjNg32wEG3J72a7: 3
+flags: {}
+_stats:
+  coreVersion: '14.369'
+  systemId: archmage
+  systemVersion: 1.42.0
+  createdTime: 1791705756296
+  modifiedTime: 1791711918770
+  lastModifiedBy: gRyQPzxMszw0RaPu
+  compendiumSource: null
+  duplicateSource: null
+  exportSource: null
+_key: '!items!fxCs58Y86MAgiBkU'

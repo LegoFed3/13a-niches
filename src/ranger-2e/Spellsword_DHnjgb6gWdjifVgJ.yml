@@ -1,0 +1,364 @@
+name: Spellsword
+type: power
+img: icons/weapons/swords/sword-flanged-lightning.webp
+system:
+  name:
+    type: String
+    label: Name
+  description:
+    type: String
+    label: Description
+    value: ''
+  powerUsage:
+    type: String
+    label: Power Usage
+    value: once-per-battle
+  recharge:
+    type: Number
+    label: Recharge
+    value: 0
+  rechargeAttempts:
+    type: Number
+    label: Number of Recharges Attempted
+    value: 0
+  quantity:
+    type: Number
+    label: Uses
+    value: 1
+  maxQuantity:
+    type: String
+    label: Max Uses
+    value: '[[max(@int.mod, @cha.mod)]]'
+  embeddedMacro:
+    type: String
+    label: Embedded Macro
+    value: ''
+  sequencer:
+    ray: ''
+    self: ''
+    target: ''
+    reversed: false
+  children: []
+  powerUsageSecondary:
+    type: String
+    label: Secondary Power Usage
+    value: ''
+  quantitySecondary:
+    type: Number
+    label: Secondary Uses
+    value: null
+  maxQuantitySecondary:
+    type: String
+    label: Max Secondary Uses
+    value: ''
+  group:
+    type: String
+    label: Group
+    value: Caster Talent
+  powerSource:
+    type: String
+    label: Power Source
+    value: class
+  powerSourceName:
+    type: String
+    label: Power Source Name
+    value: Ranger
+  powerOriginName:
+    type: String
+    label: Power Original Name
+    value: Spellsword
+  powerType:
+    type: String
+    label: Power Type
+    value: talent
+  powerLevel:
+    type: Number
+    label: Level
+    value: 1
+  actionType:
+    type: String
+    label: Action
+    value: quick
+  range:
+    type: String
+    label: Range
+    value: ''
+  trigger:
+    type: String
+    label: Trigger
+    value: ''
+  target:
+    type: String
+    label: Target
+    value: ''
+  always:
+    type: String
+    label: Always
+    value: ''
+  attack:
+    type: String
+    label: Attack
+    value: ''
+  critMod:
+    type: String
+    label: Attack
+    value: ''
+  hit:
+    type: String
+    label: Hit
+    value: ''
+  hitEven:
+    type: String
+    label: Natural Even Hit
+    value: ''
+  hitOdd:
+    type: String
+    label: Natural Odd Hit
+    value: ''
+  crit:
+    type: String
+    label: Crit
+    value: ''
+  miss:
+    type: String
+    label: Miss
+    value: ''
+  missEven:
+    type: String
+    label: Even Miss
+    value: ''
+  missOdd:
+    type: String
+    label: Odd Miss
+    value: ''
+  resources:
+    type: String
+    label: Resources
+    value: ''
+  castBroadEffect:
+    type: String
+    label: Cast for Broad Effect
+    value: ''
+  castPower:
+    type: String
+    label: Cast for Power
+    value: ''
+  sustainedEffect:
+    type: String
+    label: Opening and Sustained Effect
+    value: ''
+  finalVerse:
+    type: String
+    label: Final Verse
+    value: ''
+  special:
+    type: String
+    label: Special
+    value: >-
+      <p>You cannot use this talent or its feats in conjunction with your
+      <em>Sword Way</em> or <em>Two-Weapon Technique</em> talents, or with your
+      <em>Lethal Hunter</em> feature.</p>
+  effect:
+    type: String
+    label: Effect
+    value: >-
+      <p>When you take this talent select up to three damage types from the list
+      below. Add a fourth at 5th level, and another at 8th.</p><p>A number of
+      times per battle equal to your Intelligence or Charisma modifier
+      (whichever is higher) you can, as a quick action, imbue your melee weapon
+      with arcane energy. Choose one of the damage types you selected; on a hit,
+      your next melee weapon attack this battle deals +[[/r (@lvl)d4]] damage
+      (8th: +[[/r (@lvl)d6]]) of that type.</p><p>In addition, on a natural even
+      hit the imbued weapon also produces an extra effect depending on the
+      chosen type, as follows:</p><ul><li><p><strong>Acid:</strong> The target
+      takes a -1 penalty (cumulative) to AC until the end of the
+      battle.</p></li><li><p><strong>Cold:</strong> The target is stuck until
+      the end of its next turn.</p></li><li><p><strong>Fire:</strong> The target
+      takes 5 ongoing fire damage, easy save ends (5th level: 10 ongoing fire
+      damage, 8th level: 20 ongoing fire
+      damage).</p></li><li><p><strong>Force:</strong> The target pops free from
+      all engagements and is pushed away from you a reasonable distance unless
+      it's large or bigger. A natural 14+ roll also affects large creatures, 16+
+      huge ones. (This is useful to remove unwanted engagements from delicate or
+      wounded party members.)</p></li><li><p><strong>Lightning:</strong> The
+      target is shocked until the end of its next
+      turn.</p></li><li><p><strong>Necro:</strong> the target is vulnerable to
+      all attacks until the end of your next turn (this attack doesn't benefit
+      from the vulnerability, but your next one
+      might).</p></li><li><p><strong>Poison:</strong> The target is hindered
+      until the end of its next turn if it is staggered after the
+      attack.</p></li><li><p><strong>Psychic:</strong> The target is charmed
+      until the end of its next turn if it is staggered after the
+      attack.</p></li><li><p><strong>Thunder:</strong> The enemy closest to the
+      target also suffers half the extra damage from the
+      blast.</p></li></ul><p></p>
+  spellLevel2:
+    hide: false
+    type: String
+    label: 2nd Level Spell
+    value: ''
+  spellLevel3:
+    hide: false
+    type: String
+    label: 3rd Level Spell
+    value: ''
+  spellLevel4:
+    hide: false
+    type: String
+    label: 4th Level Spell
+    value: ''
+  spellLevel5:
+    hide: false
+    type: String
+    label: 5th Level Spell
+    value: ''
+  spellLevel6:
+    hide: false
+    type: String
+    label: 6th Level Spell
+    value: ''
+  spellLevel7:
+    hide: false
+    type: String
+    label: 7th Level Spell
+    value: ''
+  spellLevel8:
+    hide: false
+    type: String
+    label: 8th Level Spell
+    value: ''
+  spellLevel9:
+    hide: false
+    type: String
+    label: 9th Level Spell
+    value: ''
+  spellLevel10:
+    hide: false
+    type: String
+    label: 10th Level Spell
+    value: ''
+  spellLevel11:
+    hide: false
+    type: String
+    label: 11th Level Spell
+    value: ''
+  spellChain:
+    type: String
+    label: Chain Spell
+    value: ''
+  breathWeapon:
+    type: String
+    label: Breath Weapon
+    value: ''
+  sustainOn:
+    type: Number
+    label: Sustain On
+    value: null
+  rollTable:
+    type: String
+    label: Roll Table
+    value: ''
+  feats:
+    '0':
+      description:
+        type: String
+        value: >-
+          <p>You can cast the wizard spell <em>Shield</em> as if you were a
+          wizard.</p>
+      isActive:
+        type: Boolean
+        value: false
+      tier:
+        type: String
+        value: adventurer
+      powerUsage:
+        type: String
+        value: ''
+      quantity:
+        type: Number
+        value: null
+      maxQuantity:
+        type: Number
+        value: null
+    '1':
+      description:
+        type: String
+        value: >-
+          <p>Once per battle, when the E.D. is 1+, you can instead imbue your
+          weapon with a <em>homing</em> enchantment; roll 2d20s with your next
+          melee weapon attack roll, and use the result you prefer. This is in
+          addition to your usual per-battle uses of the talent.</p>
+      isActive:
+        type: Boolean
+        value: false
+      tier:
+        type: String
+        value: epic
+      powerUsage:
+        type: String
+        value: once-per-battle
+      quantity:
+        type: Number
+        value: 1
+      maxQuantity:
+        type: Number
+        value: 1
+effects:
+  - img: icons/weapons/swords/sword-flanged-lightning.webp
+    origin: Item.rvKLJw3H88yGwhLA
+    name: Acid AC Penalty
+    _id: 8jPNreott2vVpKPt
+    type: base
+    system:
+      changes:
+        - key: system.attributes.ac.value
+          value: -1
+          type: add
+          phase: initial
+    disabled: false
+    start: null
+    duration:
+      value: null
+      units: seconds
+      expiry: null
+      expired: false
+    description: ''
+    tint: '#ffffff'
+    transfer: true
+    statuses: []
+    showIcon: 1
+    folder: null
+    sort: 0
+    flags:
+      archmage:
+        stacksAlways: true
+        duration: EndOfCombat
+    _stats:
+      coreVersion: '14.369'
+      systemId: archmage
+      systemVersion: 1.42.0
+      createdTime: 1791711239952
+      modifiedTime: 1791711239952
+      lastModifiedBy: gRyQPzxMszw0RaPu
+      compendiumSource: null
+      duplicateSource: null
+      exportSource: null
+    _key: '!items.effects!DHnjgb6gWdjifVgJ.8jPNreott2vVpKPt'
+folder: null
+ownership:
+  default: 0
+  gRyQPzxMszw0RaPu: 3
+flags: {}
+_stats:
+  coreVersion: '14.369'
+  systemId: archmage
+  systemVersion: 1.42.0
+  createdTime: 1791711239952
+  modifiedTime: 1791711286927
+  lastModifiedBy: gRyQPzxMszw0RaPu
+  compendiumSource: null
+  duplicateSource: null
+  exportSource: null
+_id: DHnjgb6gWdjifVgJ
+sort: 0
+_key: '!items!DHnjgb6gWdjifVgJ'
