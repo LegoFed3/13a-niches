@@ -14,5 +14,5 @@ Remember to *enable* the module in your world(s).
 
 ## Compatibility
 
-The module is designed to work alongside the 2e premium module.
-It *can* load without it, but the system will see it contains 2e material for the core book classes and limit the power importer to this instead of loading the 1e material.
+The module is designed to work alongside the [2e premium module](https://www.foundryvtt.store/products/13th-age-core-2e).
+It *can* load without it, but you'll need to use the power impoert's "Other" tab to load the 1e class pages you want to access.
